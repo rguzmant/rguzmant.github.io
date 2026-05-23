@@ -1,4 +1,6 @@
 2026 - CV Rguzmant - Presente
+rguzmanr.github.io
+
 Agradezco el tiempo dedicado a conocer mi perfil profesional. Permítame compartir de manera breve mis motivaciones:
 •	Deseo contribuir mi experiencia en tecnologías en proyectos u organizaciones en busca de facilitar y potenciar resultados.
 •	Participar en la planificación estratégica y ejecución de proyectos en áreas como IS/IT, seguridad informática, manufactura, cadena de suministro, comerciales.
