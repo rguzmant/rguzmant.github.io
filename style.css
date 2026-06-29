@@ -1309,10 +1309,12 @@ margin-bottom: 2px;
   }
 
 .social-link {
-font-size: 8px;
-padding: 2px 8px;
-border: 1px solid #ddd;
-box-shadow: none;
+ display: inline-block;
+ margin-right: 12px;
+ font-size: 8px;
+ padding: 2px 8px;
+ border: 1px solid #ddd;
+ box-shadow: none;
 }
 
 .social-link svg {
